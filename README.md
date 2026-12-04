@@ -3,4 +3,4 @@ My Code and Pseudo Code samples
 
 ---
 
-A [Pupfish Soft](https://pupfishsoft.com) project.
+A [PupfishSoft](https://pupfishsoft.com) project.
